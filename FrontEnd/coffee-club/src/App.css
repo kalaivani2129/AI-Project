@@ -1,0 +1,104 @@
+/* Vite + React starter styles */
+#root {
+	max-width: 1280px;
+	margin: 0 auto;
+	padding: 2rem;
+	text-align: center;
+}
+
+.logo {
+	height: 6em;
+	padding: 1.5em;
+	will-change: filter;
+	transition: filter 300ms;
+}
+.logo:hover {
+	filter: drop-shadow(0 0 2em #646cffaa);
+}
+.logo.react:hover {
+	filter: drop-shadow(0 0 2em #61dafbaa);
+}
+
+@keyframes logo-spin {
+	from {
+		transform: rotate(0deg);
+	}
+	to {
+		transform: rotate(360deg);
+	}
+}
+
+@media (prefers-reduced-motion: no-preference) {
+	a:nth-of-type(2) .logo {
+		animation: logo-spin infinite 20s linear;
+	}
+}
+
+.card {
+	padding: 2em;
+}
+
+.read-the-docs {
+	color: #888;
+}
+
+/* Component styles for Coffee Club */
+
+:root{
+	--bg:#fff8f2;
+	--accent:#6b3e26;
+	--accent-2:#c98f6b;
+	--muted:#6b6b6b;
+	--container-max:1100px;
+}
+
+.container{
+	max-width:var(--container-max);
+	margin:0 auto;
+	padding:2rem 1rem;
+}
+
+.navbar{
+	background:linear-gradient(90deg,var(--accent) 0%, #8c5a3d 100%);
+	color:#fff;
+	padding:0.75rem 0;
+	box-shadow:0 2px 8px rgba(0,0,0,0.08);
+}
+.navbar .container{display:flex;align-items:center;justify-content:space-between}
+.navbar .brand{font-weight:700;letter-spacing:0.6px}
+.navbar a{color:inherit;text-decoration:none;margin-left:1rem}
+
+.hero{background:radial-gradient(circle at 10% 10%, #fff4ec 0%, var(--bg) 60%);padding:4rem 0}
+.hero h1{font-size:2.4rem;margin:0 0 0.5rem;color:var(--accent)}
+.hero p{margin:0;color:var(--muted)}
+
+.about,.menu,.testimonials,.gallery,.contact{padding:3rem 0}
+.about h2,.menu h2,.testimonials h2,.gallery h2,.contact h2{color:var(--accent);margin-bottom:1rem}
+.about p{color:#444;line-height:1.6}
+
+.menu ul{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:0.75rem}
+.menu li{background:#fff;border:1px solid #f0e6e0;padding:0.75rem;border-radius:8px;box-shadow:0 1px 3px rgba(0,0,0,0.03)}
+
+.testimonials blockquote{font-style:italic;padding:1rem;border-left:4px solid var(--accent-2);background:#fffaf6;color:#333;border-radius:6px}
+
+.gallery .images{display:grid;grid-template-columns:repeat(3,1fr);gap:0.5rem}
+.gallery .images > div{background:#f7f2ef;height:120px;border-radius:6px;display:flex;align-items:center;justify-content:center;color:#9a7a6a}
+
+.contact form{display:grid;gap:0.5rem;max-width:540px}
+.contact input,.contact textarea{border:1px solid #e6dcd6;padding:0.65rem;border-radius:6px}
+.contact textarea{min-height:120px;resize:vertical}
+.contact button{background:var(--accent);color:#fff;border:none;padding:0.7rem 1rem;border-radius:6px;cursor:pointer}
+.contact button:hover{background:#5a2f1d}
+
+.site-footer{border-top:1px solid #f0e6e0;padding:1rem 0;background:transparent;color:#6b6b6b}
+
+/* Utility and responsive tweaks */
+@media (max-width:800px){
+	.hero h1{font-size:1.8rem}
+	.gallery .images{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:480px){
+	.navbar .container{flex-direction:column;gap:0.5rem}
+	.gallery .images{grid-template-columns:1fr}
+}
+
